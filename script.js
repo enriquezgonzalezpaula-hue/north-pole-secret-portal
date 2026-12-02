@@ -222,6 +222,26 @@ Ho ho ho!`,
     signature: "Santa Claus 🎅"
 },
 {
+    id: "elf-03",
+    sender: "elf",
+    date: "2026-12-03",
+    title: "My magic... is almost gone!",
+    mission: "Bring Back the Elf's Magic",
+    greeting: "Dear Senior Green",
+    text: `I'm feeling a little sad today...
+I was so excited to finally be in your classroom, but some of you have been touching me, even after Santa and your teachers explained my special rule.
+Oh no! I'm losing my Christmas magic!
+Today, I need to stay in a secret place to try to recover my magic.
+I really want to come back and have more Christmas adventures with you, but I need your help!
+Please listen to your teachers, be kind to each other and show me that you can follow the classroom rules.
+Can you show me that you're ready for me to come back?
+I'll be checking in from my secret hiding place!
+I hope I can see you soon!
+Now it's up to you, Senior Green...`,
+    goodbye: "With a little bit of Christmas magic,",
+    signature: "Your cheeky Elf 🧝"
+},
+{
     id: "santa-04",
     sender: "santa",
     date: "2026-12-04",
