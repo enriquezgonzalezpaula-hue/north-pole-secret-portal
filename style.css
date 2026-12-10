@@ -2805,3 +2805,200 @@ body {
 }
 
 
+/* ===================================
+   ELF'S CHRISTMAS MISCHIEF
+=================================== */
+
+.mischief-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1500;
+    background: rgba(10, 15, 30, 0.85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.mischief-overlay[hidden],
+#mischief-home-button[hidden] {
+    display: none !important;
+}
+
+/* Álbum de fotografías */
+
+.mischief-window {
+    position: relative;
+    width: 100%;
+    max-width: 1000px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 30px;
+
+    background: radial-gradient(
+        ellipse at center,
+        #fff6df,
+        #e7d3ad
+    );
+
+    border: 6px double #b58a48;
+    border-radius: 20px;
+    color: #31563b;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+
+/* Título y subtítulo */
+
+#mischief-title {
+    font-family: 'Berkshire Swash', cursive;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: normal;
+    margin: 15px 0 5px;
+}
+
+.mischief-subtitle {
+    font-family: 'Indie Flower', cursive;
+    font-size: 1.4rem;
+    margin-bottom: 30px;
+}
+
+/* Botón de cerrar */
+
+.mischief-close {
+    position: absolute;
+    top: 5px;
+    right: 12px;
+    border: none;
+    background: transparent;
+    color: #31563b;
+    font-size: 2.5rem;
+    cursor: pointer;
+}
+
+/* Distribución de las fotografías */
+
+.mischief-entries {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    padding: 10px;
+}
+
+/* Fotografías estilo Polaroid */
+
+.mischief-polaroid {
+    min-width: 0;
+    background: #fffdf5;
+    padding: 12px 12px 18px;
+    box-shadow: 2px 5px 12px rgba(0,0,0,0.25);
+    transform: rotate(-2deg);
+    transition: transform 0.3s ease;
+}
+
+.mischief-polaroid:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+.mischief-polaroid:hover {
+    transform: rotate(0deg) scale(1.03);
+}
+
+.mischief-polaroid img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background: #f3efe6;
+    cursor: zoom-in;
+}
+
+/* Fecha de cada travesura */
+
+.mischief-date {
+    font-family: 'Indie Flower', cursive;
+    font-size: 1rem;
+    color: #96734d;
+    margin: 10px 0 4px;
+}
+
+/* Frase escrita por el elfo */
+
+.mischief-caption {
+    font-family: 'Indie Flower', cursive;
+    font-size: 1.3rem;
+    font-weight: bold;
+    line-height: 1.2;
+    color: #31563b;
+    margin: 5px 0;
+}
+
+/* Firma del elfo */
+
+.mischief-signature {
+    font-family: 'Indie Flower', cursive;
+    font-size: 1.4rem;
+    margin-top: 35px;
+    color: #31563b;
+}
+
+/* Adaptación a móviles */
+
+@media (max-width: 768px) {
+
+    .mischief-overlay {
+        padding: 10px;
+    }
+
+    .mischief-window {
+        padding: 25px 12px;
+    }
+
+    .mischief-entries {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+        padding: 5px;
+    }
+
+    .mischief-polaroid {
+        padding: 7px 7px 12px;
+    }
+
+    .mischief-caption {
+        font-size: 1.1rem;
+    }
+
+    .mischief-date {
+        font-size: 0.9rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mischief-polaroid {
+        transition: none;
+    }
+}
+
+/* Botón del álbum en la página principal */
+
+.mischief-home {
+    left: 16%;
+    top: 29%;
+    width: clamp(100px, 12vw, 180px);
+}
+
+/* Botón adaptado a móviles */
+
+@media (max-width: 768px) {
+    .portal .mischief-home {
+        position: relative;
+        inset: auto;
+        width: 90px;
+    }
+}
+
+/* Mostrar las fotos ampliadas por encima del álbum */
+
+.photo-viewer {
+    z-index: 1600;
+}
