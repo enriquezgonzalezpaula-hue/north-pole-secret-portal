@@ -273,27 +273,40 @@ Ho ho ho!`,
     sender: "santa",
     date: "2026-12-10",
     title: "The Final Concert Inspection!",
-    mission: "The Final Christmas Rehearsal",
+    mission: null,
     greeting: "Dear Senior Green,",
     text: `Ho ho ho!
-Tomorrow is the big day!
-Your Christmas concert is almost here!
-Everyone at the North Pole is getting very excited.
-Rudolph has been practising his singing again.
-Unfortunately, he still sounds like a squeaky door!
-But he is trying his very best, and that is what matters.
-I have one final concert mission for you!
-
-Mission Number 6:
-🎄 The Final Christmas Rehearsal!
-Practise your Christmas songs one more time.
-Remember the words, use your beautiful singing voices and give everyone your biggest smiles!
-But most importantly, have lots and lots of fun!
-You have worked so hard, and I am very proud of you.
-Tomorrow, let your Christmas magic shine!
+Today is the big day!
+Your Christmas concert is finally here!
+I've been watching you practise your Christmas songs, and I'm so, so proud of you all!
+You've worked really hard, and I know you're going to be amazing.
+Sing your hearts out, show everyone your beautiful smiles and, most importantly, have lots of fun!
+Everyone at the North Pole is cheering for you!
 Ho ho ho!`,
     goodbye: "Good luck, my little Christmas stars!",
     signature: "Santa Claus 🎅"
+},
+{
+    id: "elf-11",
+    sender: "elf",
+    date: "2026-12-11",
+    title: "Oops! I Almost Forgot!",
+    mission: null,
+    greeting: "Hello, my little friends!",
+    text: `Oopsie!
+I've been so busy getting into mischief that I completely forgot to update the photos of my adventures in Senior Green!
+But guess what?
+I've finally put all my photos together in a special Christmas album!
+Just look for the red book called Elf's Christmas Mischief!
+I'll keep adding new photos of my cheeky adventures.
+I wonder what I'll get up to next... Hehehe!
+And guess what else?
+My teddy friends and I have been practising for your Christmas concert too!
+We've got our instruments ready and we can't wait to join in!
+I'm so excited to hear you sing today.
+Let's make some Christmas magic together!`,
+    goodbye: "Good luck, my little Christmas stars!",
+    signature: "Your cheeky Elf 🧝"
 },
 {
     id: "santa-06",
