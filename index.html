@@ -127,6 +127,23 @@
 
     </button>
 
+    <!-- Elf's Christmas Mischief -->
+<button id="mischief-home-button"
+        class="home-magic-button mischief-home"
+        type="button"
+        aria-label="Open Elf's Christmas Mischief"
+        hidden>
+
+    <img src="assets/images/elf-mischief-button.png"
+         alt="Elf's Christmas Mischief">
+
+    <span class="magic-notification"
+          id="mischief-notification"
+          aria-label="New elf mischief"
+          hidden>📸</span>
+
+</button>
+
 </div> <!-- Cierre de home-magical-navigation -->
 
 <!-- ===================================
@@ -405,6 +422,42 @@
   </div>
 </div>
 
+<!-- ELF'S CHRISTMAS MISCHIEF -->
+<div id="mischief-overlay" class="mischief-overlay" hidden>
+
+    <section class="mischief-window"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="mischief-title">
+
+        <button id="close-mischief"
+                class="mischief-close"
+                type="button"
+                aria-label="Close album">
+            ×
+        </button>
+
+        <h2 id="mischief-title">
+            ✦ Elf's Christmas Mischief ✦
+        </h2>
+
+        <p class="mischief-subtitle">
+            My cheeky adventures in Senior Green!
+        </p>
+
+        <div id="mischief-entries"
+             class="mischief-entries">
+            <!-- Photos will appear here automatically -->
+        </div>
+
+        <p class="mischief-signature">
+            With love and a little mischief,
+            Your cheeky Elf!
+        </p>
+
+    </section>
+
+</div>
 
 <!-- FULLSCREEN PHOTO VIEWER -->
 <div id="photo-viewer" class="photo-viewer" hidden>
