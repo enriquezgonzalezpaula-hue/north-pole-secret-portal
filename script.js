@@ -1462,3 +1462,169 @@ setInterval(updateMagicGiftVisibility, 60000);
 openMagicGiftButton?.addEventListener("click", () => {
     openElfArrival();
 });
+
+// ===================================
+// ELF'S CHRISTMAS MISCHIEF
+// ===================================
+
+const elfMischief = [
+    {
+        id: "mischief-01",
+        date: "2026-12-01",
+        photo: "assets/images/mischief/elf-01-dec.jpg",
+        caption: "Surprise! I'm everywhere! 📸"
+    },
+    {
+        id: "mischief-02",
+        date: "2026-12-02",
+        photo: "assets/images/mischief/elf-02-dec.jpg",
+        caption: "Click, click, click! Look what I've made!"
+    },
+    {
+        id: "mischief-07",
+        date: "2026-12-07",
+        photo: "assets/images/mischief/elf-07-dec.jpg",
+        caption: "Ouchie! Even elves need a little rest!"
+    },
+    {
+        id: "mischief-08",
+        date: "2026-12-08",
+        photo: "assets/images/mischief/elf-08-dec.jpg",
+        caption: "Oh deer! I'm all tangled up!"
+    },
+    {
+        id: "mischief-09",
+        date: "2026-12-09",
+        photo: "assets/images/mischief/elf-09-dec.jpg",
+        caption: "Oopsie! I wrapped myself instead of the presents!"
+    },
+    {
+        id: "mischief-10",
+        date: "2026-12-10",
+        photo: "assets/images/mischief/elf-10-dec.jpg",
+        caption: "A little paper chaos!"
+    }
+];
+
+// Elementos del álbum
+
+const mischiefButton = document.getElementById("mischief-home-button");
+const mischiefOverlay = document.getElementById("mischief-overlay");
+const mischiefEntries = document.getElementById("mischief-entries");
+const closeMischiefButton = document.getElementById("close-mischief");
+const mischiefNotification = document.getElementById("mischief-notification");
+
+// Travesuras disponibles según la fecha
+
+function getAvailableMischief() {
+    const today = getChristmasDate();
+
+    return elfMischief
+        .filter(entry => entry.date <= today)
+        .sort((a, b) => b.date.localeCompare(a.date));
+}
+
+// Mostrar las Polaroids
+
+function renderMischief() {
+
+    mischiefEntries.innerHTML = "";
+
+    const availableMischief = getAvailableMischief();
+
+    availableMischief.forEach(entry => {
+
+        const card = document.createElement("article");
+        card.className = "mischief-polaroid";
+
+        const photo = document.createElement("img");
+        photo.src = entry.photo;
+        photo.alt = entry.caption;
+        photo.title = "Click to enlarge";
+        photo.loading = "lazy";
+
+        photo.addEventListener("click", () => {
+            openFullscreenPhoto(entry.photo, entry.caption);
+        });
+
+        const date = document.createElement("p");
+        date.className = "mischief-date";
+
+        date.textContent = new Date(
+            entry.date + "T12:00:00"
+        ).toLocaleDateString("en-IE", {
+            day: "numeric",
+            month: "long"
+        });
+
+        const caption = document.createElement("p");
+        caption.className = "mischief-caption";
+        caption.textContent = entry.caption;
+
+        card.appendChild(photo);
+        card.appendChild(date);
+        card.appendChild(caption);
+
+        mischiefEntries.appendChild(card);
+    });
+}
+
+// Notificaciones de nuevas travesuras
+
+function updateMischiefNotifications() {
+
+    const availableMischief = getAvailableMischief();
+
+    mischiefButton.hidden = availableMischief.length === 0;
+
+    const hasNewMischief = availableMischief.some(entry =>
+        localStorage.getItem("seen-" + entry.id) !== "true"
+    );
+
+    mischiefNotification.hidden = !hasNewMischief;
+}
+
+// Abrir el álbum
+
+function openMischief() {
+
+    renderMischief();
+
+    mischiefOverlay.hidden = false;
+
+    getAvailableMischief().forEach(entry => {
+        localStorage.setItem("seen-" + entry.id, "true");
+    });
+
+    updateMischiefNotifications();
+
+    closeMischiefButton.focus();
+}
+
+// Cerrar el álbum
+
+function closeMischief() {
+    mischiefOverlay.hidden = true;
+    mischiefButton.focus();
+}
+
+// Eventos de los botones
+
+mischiefButton.addEventListener("click", openMischief);
+
+closeMischiefButton.addEventListener("click", closeMischief);
+
+// Cerrar pulsando fuera del álbum
+
+mischiefOverlay.addEventListener("click", event => {
+
+    if (event.target === mischiefOverlay) {
+        closeMischief();
+    }
+});
+
+// Activar el álbum y comprobar novedades
+
+updateMischiefNotifications();
+
+setInterval(updateMischiefNotifications, 60000);
