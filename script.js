@@ -411,6 +411,55 @@ I hope you have the most wonderful Christmas filled with laughter, happiness and
 Merry Christmas, Senior Green!`,
     goodbye: "With all my love,",
     signature: "Santa Claus 🎅"
+},
+
+{
+    id: "elf-22",
+    sender: "elf",
+    date: "2026-12-22",
+    title: "See You Next Year, Senior Green!",
+    mission: null,
+    greeting: "My dear Senior Green,",
+    text: `Oh, my little friends...
+It's time for me to go back to the North Pole!
+I've had the most magical time with you.
+From singing at your Christmas concert to becoming Spider-Elf, sailing on a pirate ship and even meeting the Grinch!
+We've shared so many adventures, giggles and special moments.
+I've left you a little something to remember me by.
+You can also look back at all our adventures in my special Christmas album whenever you miss me!
+Thank you for making my Christmas so magical.
+Keep smiling, keep being kind and never stop believing in magic.
+I'll tell Santa all about the wonderful children in Senior Green!
+This isn't goodbye forever...
+It's just see you next year!
+I love you all and I'll miss you so much!`,
+    goodbye: "With the biggest elf hugs and lots of love,",
+    signature: "Your cheeky little Elf xx 🧝"
+},
+
+{
+    id: "santa-23",
+    sender: "santa",
+    date: "2026-12-23",
+    title: "One Last Letter from the North Pole",
+    mission: null,
+    greeting: "My dear Senior Green,",
+    text: `Ho ho ho!
+Christmas is almost here!
+Your cheeky little elf is on his way back to the North Pole, and I can't wait to hear all about his adventures with you.
+I've been watching you throughout all the year, and I'm incredibly proud of you all.
+You've filled your classroom with kindness, laughter, friendship and Christmas magic.
+Now it's time to enjoy the holidays with the people you love.
+Here at the North Pole, the elves are wrapping the last presents, the reindeer are getting ready and my sleigh is almost packed!
+Rudolph's nose is shining brighter than ever!
+Remember that the greatest Christmas magic isn't found inside a present.
+It's found in the love, kindness and happiness we share with others.
+Thank you for being such wonderful little Christmas stars.
+I'll be flying over Dublin very soon!
+Merry Christmas, Senior Green!
+Ho ho ho!`,
+    goodbye: "With lots of love and Christmas magic,",
+    signature: "Santa Claus 🎅"
 }
 
 ];
