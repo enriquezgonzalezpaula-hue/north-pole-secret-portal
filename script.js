@@ -1516,7 +1516,56 @@ const elfMischief = [
         date: "2026-12-10",
         photo: "assets/images/mischief/elf-10-dec.jpg",
         caption: "A little paper chaos!"
-    }
+    },
+
+    {
+    id: "mischief-11",
+    date: "2026-12-11",
+    photo: "assets/images/mischief/elf-11-dec.jpg",
+    caption: "Ready to rock around the Christmas tree!"
+},
+{
+    id: "mischief-14",
+    date: "2026-12-14",
+    photo: "assets/images/mischief/elf-14-dec.jpg",
+    caption: "I came in like a wrecking ball!"
+},
+{
+    id: "mischief-15",
+    date: "2026-12-15",
+    photo: "assets/images/mischief/elf-15-dec.jpg",
+    caption: "Look at me! I'm a Christmas bauble!"
+},
+{
+    id: "mischief-16",
+    date: "2026-12-16",
+    photo: "assets/images/mischief/elf-16-dec.jpg",
+    caption: "Your friendly neighbourhood Spider-Elf!"
+},
+{
+    id: "mischief-17",
+    date: "2026-12-17",
+    photo: "assets/images/mischief/elf-17-dec.jpg",
+    caption: "Ahoy, mateys! Captain Elf is on board!"
+},
+{
+    id: "mischief-18",
+    date: "2026-12-18",
+    photo: "assets/images/mischief/elf-18-dec.jpg",
+    caption: "Special delivery for Santa!"
+},
+{
+    id: "mischief-21",
+    date: "2026-12-21",
+    photo: "assets/images/mischief/elf-21-dec.jpg",
+    caption: "Oh no! The Grinch is here!"
+},
+{
+    id: "mischief-22",
+    date: "2026-12-22",
+    photo: "assets/images/mischief/elf-22-dec.jpg",
+    caption: "A little goodbye, a big hug and lots of love. See you next year!"
+}
 ];
 
 // Elementos del álbum
